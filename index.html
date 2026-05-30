@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>EduTech Interactive Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <!-- LOADER -->
+     <div class="loader" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <header>
+        <h1>EduTech Learning Platform</h1>
+        <p>Interactive Multimedia Course</p>
+    </header>
+
+    <nav>
+        <button class="active" onclick="showPage('home')">Home</button>
+        <button onclick="showPage('courses')">Courses</button>
+        <button onclick="showPage('testing')">User Testing</button>
+    </nav>
+
+    <div class="container">
+        <div id="home" class="section active">
+            <h2>Welcome</h2>
+            <p>Platform ini digunakan untuk mempelajari konsep multimedia secara interaktif.</p>
+        </div>
+        
+        <div id="courses" class="section">
+            <h2>Course List</h2>
+            
+            <div class="card">
+                <h3>HTML Fundamentals</h3>
+                <p>Pelajari dasar pembuatan website.</p>
+                <button class="action">Start Course</button>
+            </div>
+            
+            <div class="card">
+                <h3>CSS Layout & Animation</h3>
+                <p>Belajar desain UI modern.</p>
+                <button class="action">Start Course</button>
+            </div>
+            
+            <div class="card">
+                <h3>JavaScript Interactivity</h3>
+                <p>Membuat website interaktif.</p>
+                <button class="action">Start Course</button>
+            </div>
+        </div>
+        
+        <div id="testing" class="section">
+            <h2>Mini User Testing</h2>
+            <p>Seberapa mudah Anda menggunakan platform ini?</p>
+            
+            <button class="action" onclick="rate(1)">Sulit</button>
+            <button class="action" onclick="rate(2)">Cukup Mudah</button>
+            <button class="action" onclick="rate(3)">Sangat Mudah</button>
+            
+            <p class="result" id="result" style="margin-top: 15px; font-weight: 500;"></p>
+        </div>
+    </div>
+
+    <script src="function.js"></script> 
+
+    <footer>
+        Ni Nyoman Sutriani &copy; 2026 Tugas Pertemuann 9
+    </footer>  
+</body>
+</html>
